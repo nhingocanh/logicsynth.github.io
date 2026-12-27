@@ -1,0 +1,30 @@
+.panel-grip {
+  display: none;
+}
+@media (min-width: 1200px) {
+  .body > :is(.sidebar, .inspector) {
+    flex-basis: var(--panel-size);
+  }
+  .body > .panel-grip {
+    display: grid;
+    justify-items: center;
+    flex: 0 0 10px;
+    margin-inline: -5px;
+    position: relative;
+    z-index: 4;
+    cursor: col-resize;
+    user-select: none;
+    touch-action: none;
+  }
+  .panel-grip::after {
+    content: "";
+    width: 2px;
+  }
+  .panel-grip:is(:hover, :focus-visible, :active)::after {
+    background: var(--primary);
+  }
+  .body:has(.panel-grip:active) {
+    user-select: none;
+    cursor: col-resize;
+  }
+}

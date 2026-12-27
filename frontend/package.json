@@ -1,0 +1,32 @@
+{
+  "name": "logicsynth-frontend",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "tsc src/timing.ts --target es2022 --module esnext --outDir .timing --skipLibCheck && node --test tests/timing.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "fflate": "^0.8.4",
+    "katex": "^0.19.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "prettier": "^3.10.3",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

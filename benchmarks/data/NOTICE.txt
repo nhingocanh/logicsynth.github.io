@@ -1,0 +1,41 @@
+# PLA benchmark data provenance
+
+The 30 supplied PLA files match the upstream files below byte for byte.
+Repository https://github.com/classabbyamp/espresso-logic
+Commit 85265139e9598852f9388d293658a1977a829a01
+Access date 2026-12-27
+The repository carries the MIT license reproduced in LICENSE.rehost.
+The original benchmark authorship and licensing are not independently documented.
+SHA256 digests in results.json and results.csv identify the measured inputs.
+Local names use the original basename with a .pla extension.
+
+tlex/5xp1.pla
+tlex/9sym.pla
+examples/alu2
+examples/apla
+tlex/bw.pla
+tlex/clip.pla
+tlex/con1.pla
+examples/dc1
+examples/dekoder
+examples/dist
+examples/f51m
+tlex/inc.pla
+examples/m1
+examples/max128
+examples/max46
+tlex/misex1.pla
+examples/mlp4
+examples/newill
+examples/newtag
+examples/p82
+tlex/rd53.pla
+tlex/rd73.pla
+tlex/rd84.pla
+examples/root
+tlex/sao2.pla
+examples/sqn
+examples/sqr6
+tlex/squar5.pla
+examples/wim
+tlex/xor5.pla
